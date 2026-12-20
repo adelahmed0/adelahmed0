@@ -6,6 +6,7 @@
 
 [![Profile views](https://komarev.com/ghpvc/?username=adelahmed0&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/adelahmed0)
 [![GitHub followers](https://img.shields.io/github/followers/adelahmed0?style=for-the-badge&logo=github&color=181717)](https://github.com/adelahmed0?tab=followers)
+[![Portfolio](https://img.shields.io/badge/Portfolio-071233?style=for-the-badge&logo=vercel&logoColor=white)](https://adel-porfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adel-ahmed-fathelbab)
 [![Email](https://img.shields.io/badge/Email-adel15952@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adel15952@gmail.com)
 [![Twitter](https://img.shields.io/badge/Twitter-@AdelDeveloperX-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/AdelDeveloperX)
@@ -65,12 +66,13 @@ Full Stack Developer who ships **web**, **mobile**, and **API** products with a 
 
 ## Featured Projects
 
-| Project                                                       | Role / focus                      | Stack                                   |
-| ------------------------------------------------------------- | --------------------------------- | --------------------------------------- |
-| [**Smart Lead Tech**](https://smartleadtech.com/)             | Marketing site & product presence | Next.js, Tailwind, Framer Motion, SEO   |
-| [**Fypi**](https://fypi.com/en)                               | POS & business ops platform       | Next.js, i18next, Supabase, Vite        |
-| [**The Wild Oasis**](https://the-wild-oasis-adel.vercel.app/) | Hotel admin dashboard             | React, Supabase, React Router, Tailwind |
-| [**Qaweny**](https://qawenyservice.com/)                      | Fitness & coaching marketplace    | Full-stack web, auth, booking flows     |
+| Project                                                       | Role / focus                                                          | Stack                                            |
+| ------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------ |
+| [**Hader**](https://gethader.com)                             | Shift-staffing platform: API, admin dashboard, website and mobile app | NestJS, PostgreSQL, React, Next.js, React Native |
+| [**Smart Lead Tech**](https://smartleadtech.com/)             | Company site in Arabic and English                                    | Next.js, TypeScript, Tailwind, Three.js          |
+| **Fypi**                                                      | POS & business ops platform                                           | Next.js, TypeScript, Tailwind, Redux Toolkit     |
+| [**The Wild Oasis**](https://the-wild-oasis-adel.vercel.app/) | Hotel admin dashboard                                                 | React, Supabase, React Router, styled-components |
+| **Qaweny**                                                    | Fitness & coaching marketplace                                        | Full-stack web, auth, booking flows              |
 
 ---
 
